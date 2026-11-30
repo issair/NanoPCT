@@ -21,7 +21,7 @@ The repository is organized into several experimental modules supporting:
 
 An interactive online demo for **NanoPCT** is available on Huggingface. It will allow you to explore and test the model interactively in your browser—including predicting nanoparticle–protein corona adsorption, running zero-shot queries on unseen proteins.
 
-👉 [Try the online demo](<[DEMO_URL](https://huggingface.co/spaces/Xinhe123456/NanoPCT)>)
+👉 [Try the online demo](https://huggingface.co/spaces/Xinhe123456/NanoPCT)
 
 ---
 
